@@ -1,3 +1,6 @@
+# create a function max_odd_num with one parameter num
+#that will return largest odd number from num
+
 def max_odd_number(number):
 
     while(number!=0):

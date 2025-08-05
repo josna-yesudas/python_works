@@ -1,3 +1,4 @@
+
 def add_numbers(num1,num2):
 
     result=num1+num2
@@ -7,3 +8,11 @@ def add_numbers(num1,num2):
 add_result=add_numbers(100,200)
 
 print(add_result)
+
+def add_numbers(num1,num2):
+
+    result=num1+num2
+
+    return result
+
+print(add_numbers(100,200))
