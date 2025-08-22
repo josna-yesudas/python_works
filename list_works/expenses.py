@@ -35,3 +35,11 @@ for e in expenses:
     total_exp+=e
 
 print(total_exp)
+
+costly_exp=max(expenses)
+
+print(costly_exp)
+
+avg_expense=total_exp/len(expenses)
+
+print(avg_expense)
