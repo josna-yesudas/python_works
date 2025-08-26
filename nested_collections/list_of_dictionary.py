@@ -35,4 +35,14 @@ print(all_movie_names)
 
 malayalam_movies=[m.get("title")for m in movies if m.get("language")=="Malayalam"]
 
-print(malayalam_movies)
+#in which year most number of movies released
+
+all_years=[m.get("year")for m in movies ]
+
+year_count={y:all_years.count(y) for y in all_years}
+
+print(year_count)
+
+max_movies=max(year_count,key=year_count.get)
+
+print(max_movies)

@@ -1,3 +1,3 @@
 num=int(input("enter number:"))
 
-print(num%40)
+print(num%10)
